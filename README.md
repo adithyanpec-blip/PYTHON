@@ -47,3 +47,4 @@ From the project folder, run:
 
 ```bash
 python main.py
+```
