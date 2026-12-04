@@ -40,3 +40,10 @@ The menu should repeat until the user chooses **Quit**. Put each tool's logic in
 ## Course reference
 
 [Learn Python - Full Course for Beginners](https://www.youtube.com/watch?v=rfscVS0vtbw)
+
+## How to run
+
+From the project folder, run:
+
+```bash
+python main.py
